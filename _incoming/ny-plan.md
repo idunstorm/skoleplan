@@ -1,9 +1,9 @@
 # Klarte ikke tolke ny ukeplan automatisk (uke 25)
 
-- Oppdaget: 2026-12-17T11:40
+- Oppdaget: 2026-12-18T11:17
 - Uker i planen nå: [25]  (plan.yaml hadde [25, 26])
 - Kilde: https://docs.google.com/document/d/e/2PACX-1vTYhpFV8CFjnH80_qUE__glc_tB6niOE6I7pD2In1nOez5zk5doG3Dlumcz1qmiCALtxRJIND7BUL1B/pub
-- Feil: Tolkning feilet (forbigående?): Alle 3 tolkningsforsøk feilet. Siste: Claude Code feilet (1): {"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"6cb3bb43-4099-4890-a9e4-d70bff72e9a6","total_cost_usd":0,"usage":{"output_tokens_details":{"thinking_tokens":0},"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard","fallback_credit":null},"modelUsage":{},"permission_denials":[],"terminal_reason":"api_error","fast_mo
+- Feil: Tolkning feilet (forbigående?): Alle 3 tolkningsforsøk feilet. Siste: Claude Code feilet (1): {"duration_api_ms":0,"stop_reason":"stop_sequence","session_id":"41397812-cc60-4cb3-80cb-45ffba700395","total_cost_usd":0,"usage":{"output_tokens_details":{"thinking_tokens":0},"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard","fallback_credit":null},"modelUsage":{},"permission_denials":[],"terminal_reason":"api_error","fast_mo
 
 Forrige plan er beholdt, så appen viser fortsatt gyldig info.
 For å fikse: send lenken over til Claude, så får du en oppdatert `data/plan.yaml` tilbake – eller kjør workflowen på nytt.
